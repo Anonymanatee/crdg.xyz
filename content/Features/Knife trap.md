@@ -21,7 +21,7 @@ can do it properly.
 
 It is of note the trap is also used for cutting
 [[Lemon|Lemons]] and gold lemons before juicing. In
-order to do this properly use a [[Component Machine|component machine]] and
+order to do this properly use a [[more component points|component machine]] and
 [[Spikes|Spikes]] to create a platform to catch the
 lemon halves, otherwise they will probably fall off.
 

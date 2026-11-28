@@ -32,4 +32,4 @@ The **Uranium Rod** is a **Component** obtainable through the [[items/regular-it
 
 The Uranium Rod has no intrinsic function; instead, it has a number of supplementary uses.
 
-For example, the Uranium Rod is used to fuel the [[components/Fab|Fab]] and the [[components/nuclear-motor|Nuclear Motor]]. It is also used in a number of Cauldron and Anvil recipes, viewable on their respective articles.
+For example, the Uranium Rod is used to fuel the [[Fab|Fab]] and the [[components/nuclear-motor|Nuclear Motor]]. It is also used in a number of Cauldron and Anvil recipes, viewable on their respective articles.

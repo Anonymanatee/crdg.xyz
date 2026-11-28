@@ -44,7 +44,7 @@ class: potion
 
 Makes the player unable to move and turns them into a golden statue
 
-[[Collectibles/Cauldron|Cauldron]]: [[Components/Gold|Gold]]
+[[Collectibles/Cauldron|Cauldron]]: [[Gold|Gold]]
 
 [Source notes](https://docs.google.com/document/d/1e596lGtcqha5UJ0B3TbnV4otxj5TkY13zfzx_dPbkro/edit) (last updated 11/9/2026).
 

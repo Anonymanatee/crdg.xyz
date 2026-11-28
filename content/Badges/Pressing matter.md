@@ -25,10 +25,10 @@
 > 
 > | Type | Secret |
 > | --- | --- |
-> | **Requirements** | - [[Component Machine]] <br>- [[Glue]] |
+> | **Requirements** | - [[more component points]] <br>- [[Glue]] |
 > | **Reward(s)** | - [[Stapler]] <br>- [[Gas Station]] Door |
 
-**Pressing matter** is a badge added on **June 23rd, 2024** during the **summer update pt1** along with the [[Delicious Citrus]] badge. It awards the [[content/Items/Regular Items/Stapler|Stapler]] item and unlocks the door behind the [[Gas Station]][^1], but requires the [[Component Machine]] and [[content/Items/Regular Items/Glue|Glue]] to be obtained[^2]. It is the first badge to be a part of the **"secret badges"** series, therefore meaning that the badge wasn't given a full obtainment method on release.
+**Pressing matter** is a badge added on **June 23rd, 2024** during the **summer update pt1** along with the [[Delicious Citrus]] badge. It awards the [[content/Items/Regular Items/Stapler|Stapler]] item and unlocks the door behind the [[Gas Station]][^1], but requires the [[more component points]] and [[content/Items/Regular Items/Glue|Glue]] to be obtained[^2]. It is the first badge to be a part of the **"secret badges"** series, therefore meaning that the badge wasn't given a full obtainment method on release.
 ## Obtainment
 
 It is best recommended to get the [[Delicious Citrus]] badge while getting this badge to save time, but it is not required. It is also recommended to get both badges at either [[Gas Station]] or [[content/Places/Cathedral|Cathedral]], as they have a lot of empty spaces and have some objects required for the badge.

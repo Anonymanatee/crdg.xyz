@@ -16,7 +16,7 @@
 > | --- | --- |
 > | Gives | glue item |
 
-Gives player [[content/Items/Regular Items/Glue|Glue]] item, which can be used to glue uncollided parts, best used with [[content/Gamepasses/component machine|component machine]].
+Gives player [[content/Items/Regular Items/Glue|Glue]] item, which can be used to glue uncollided parts, best used with [[more component points|more component points]].
 
 More information can be found on [[content/Items/Regular Items/Glue|Glue]] page!
  > [!Info]

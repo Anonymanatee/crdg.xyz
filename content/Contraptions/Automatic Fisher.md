@@ -12,7 +12,7 @@ Then you can basically just use whatever way you want to cast/reel it you can:
 For **swing**, casting the rod would require you to jam the servo then activate the servo so when the servo is released it swings so quickly that is fast the hook.
 
 For **Spinning**, you'll need a some way to stops the rod from spinning right? there's some component that can help you do it:
-- [[components/attachment|attachement]]
+- [[Attachment|attachement]]
 - tacker + instant release
 - cart hood or any realistic cart parts
 

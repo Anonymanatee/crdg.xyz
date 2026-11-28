@@ -38,7 +38,7 @@ The **Rusty Fishing Rod**, also known as the **Bill's Rod**, **Old Rod** or **Li
 ## Pros and Cons
 <p style="color: rgb(138, 191, 33)">Pros:</p>
 
-- You can effortlessly create an automatic rusty fishing rod farm using a [[leafblower]] and a cardboard wall.
+- You can effortlessly create an automatic rusty fishing rod farm using a [[Leafblower]] and a cardboard wall.
 	- However, due to the rusty fishing rod taking twice as longer as a regular fishing rod and it's placement being the second island in the game, it is very prone to griefing and inefficient in public servers.
 - You are able to use this rod in automatic fishers as a delay tool to know when all of the other rods have finished casting due to it's slow cast time.
 

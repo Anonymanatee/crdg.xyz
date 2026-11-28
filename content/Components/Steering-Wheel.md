@@ -1,7 +1,7 @@
 ---
 title: Steering Wheel
 class: component
-acquisition: Component machine
+acquisition: more component points component machine
 tags:
   - components/component-machine
 image: Component image.png
@@ -55,7 +55,7 @@ dateAdded:
 ---
 ## Overview
 
-The Steering Wheel, being added in the Aerodynamics Update, is a component that allows you to steer any vehicle you attach it to. It can be spawned in with the [[Component Machine]].
+The Steering Wheel, being added in the Aerodynamics Update, is a component that allows you to steer any vehicle you attach it to. It can be spawned in with the [[more component points]].
 
 ## Properties
 

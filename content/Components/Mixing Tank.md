@@ -42,35 +42,14 @@ class: component
     </div>
 </div>
 
-### [[Features/Liquids/Ethylene|Ethylene]]
 
-- [[Petrolium|Petrolium]]
-- [[Features/Gases/Steam|Steam]]
-
-### [[Features/Liquids/Ethylene dichloride|Ethylene dichloride]]
-
-- [[Features/Liquids/Ethylene|Ethylene]]
-- [[Features/Gases/Chlorine|Chlorine]]
-
-### [[Features/Liquids/PVC resin|PVC resin]]
-
-- [[Features/Liquids/Water|Water]]
-- [[Features/Liquids/Vinyl chloride monomer|Vinyl chloride monomer]]
-
-### [[Features/Liquids/Water|Water]]
-
-- [[Features/Gases/Hydrogen|Hydrogen]]
-- [[Features/Gases/Oxygen|Oxygen]]
-
-### [[Features/Liquids/Water|Water]]
-
-- [[Features/Liquids/Stillwater|Stillwater]]
-- [[Features/Gases/Chlorine|Chlorine]]
-
-### [[Features/Liquids/Supreme fertilizer|Supreme fertilizer]]
-
-- [[Features/Potions/Car potion|Car potion]]
-- [[Features/Liquids/Lightningade|Lightningade]]
-- [[Features/Liquids/Malleable gold|Malleable gold]]
+| Name                      | Recipe                                               | Taste                                                  | Description | Image                                                                             |
+| ------------------------- | ---------------------------------------------------- | ------------------------------------------------------ | ----------- | --------------------------------------------------------------------------------- |
+| [[Ethylene]]              | [[Petroleum]], [[Steam]]                             | "It tastes faint and sweet but makes me lightheaded"   |             |                                                                                   |
+| [[Ethylene dichloride]]   | [[Ethylene]], [[Chlorine]]                           | "It tastes like a sweet pool but makes me lightheaded" |             |                                                                                   |
+| [[PVC resin]]             | [[Water]], [[Vinyl chloride monomer]]                | "It tastes like sweet plastic"                         |             |                                                                                   |
+| [[Water]]                 | [[Hydrogen]], [[Oxygen]]                             | "It tastes refreshing"                                 |             | ![[wiki-1795838973246-637e9e44-image.png]]Water on its own, and water in a glass. |
+| [[Water\|Purified Water]] | [[Stillwater]], [[Chlorine]]                         | Same as [[water]]                                      |             | Same as [[water]]                                                                 |
+| [[Supreme Fertilizer]]    | [[Car Potion]], [[Lightningade]], [[Malleable Gold]] | Unknown / N/A                                          |             | ![[Pasted image 20261128160815.png]]                                              |
 
 [Source notes](https://docs.google.com/document/d/1e596lGtcqha5UJ0B3TbnV4otxj5TkY13zfzx_dPbkro/edit) (last updated 11/9/2026).

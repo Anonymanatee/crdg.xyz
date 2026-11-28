@@ -153,12 +153,12 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 
 - [[Fluxirivation crystal|Fluxirivation crystal]]
 - [[Martian scrap|Martian scrap]] 2x
-- [[Components/ORB|ORB]]
+- [[ORB|ORB]]
 
 #### [[Bridge|Bridge]]
 
 - [[Martian scrap|Martian scrap]] 2x
-- [[Components/Wireless Signaler|Wireless signaller]]
+- [[Wireless Signaler|Wireless signaller]]
 
 #### [[Flat plane|Flat plane]]
 
@@ -171,9 +171,9 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 #### [[Alien Looker|Looker]]
 
 - [[Fluxirivation crystal|Fluxirivation crystal]]
-- [[Components/Seeker|Seeker]]
+- [[Seeker|Seeker]]
 
-#### [[Components/Fab|Printer]]
+#### [[Fab|Printer]]
 
 - [[Fluxirivation crystal|Fluxirivation crystal]] 2x
 - [[Martian scrap|Martian scrap]]
@@ -186,15 +186,15 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 
 - Unknown
 
-#### [[Components/Tractor Beam|Tractor beam]]
+#### [[Tractor Beam|Tractor beam]]
 
 - [[Fluxirivation crystal|Fluxirivation crystal]]
-- [[Components/Leafblower|Leafblower]]
+- [[Leafblower|Leafblower]]
 - [[Martian scrap|Martian scrap]]
 
-#### [[Components/Worldspike|Worldspike]]
+#### [[Worldspike|Worldspike]]
 
-- [[Components/Anti-Gravity Device|Anti-gravity device]]
+- [[Anti-Gravity Device|Anti-gravity device]]
 - [[Fluxirivation crystal|Fluxirivation crystal]]
 - [[Components/Spikes|Spikes]]
 
@@ -210,13 +210,13 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 #### [[Conduit Pipe|Conduit Pipe]]
 
 - [[Funnel pipe|Funnel pipe]]
-- [[Components/Leafblower|Leafblower]] 2x
-- [[Components/Tractor Beam|Tractor beam]]
+- [[Leafblower|Leafblower]] 2x
+- [[Tractor Beam|Tractor beam]]
 
 #### [[DP-28|DP-28]]
 
 - [[1911|1911]] 2x
-- [[Components/Chauchat|Chauchat]] 2x
+- [[Chauchat|Chauchat]] 2x
   1911 2x, Rifle 2x
 - [[Sniper Rifle|Rifle]] 2x
   Dart shooter, Gun, Lens
@@ -224,21 +224,21 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 #### [[MG-42|MG-42]]
 
 - [[1911|1911]] 2x
-- [[Components/Chauchat|Chauchat]] 2x
+- [[Chauchat|Chauchat]] 2x
   1911 2x, Rifle 2x
-- [[Components/DP-28|DP-28]] 2x
+- [[DP-28|DP-28]] 2x
   Chauchat 2x
 - [[Sniper Rifle|Rifle]] 2x
   Dart shooter, Gun, Lens
 
 #### [[Quantum aligner|Quantum aligner]]
 
-- [[Components/Alien Looker|Looker]]
-- [[Components/Wireless Signaler|Wireless signaller]]
+- [[Alien Looker|Looker]]
+- [[Wireless Signaler|Wireless signaller]]
 
 #### [[Spear cannon|Spear cannon]]
 
-- [[Components/Speargun|Speargun]]
+- [[Speargun|Speargun]]
 - [[Breech-Loading Cannon|Tank cannon]]
   Cannon, Straight pipe
 
@@ -263,7 +263,7 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 - [[Components/Speaker|Speaker]] 2x
 - [[Components/Uranium Rod|Uranium rod]] 4x
 - [[Components/Ball Of Oblotenium|Ball of oblotenium]]
-- [[Components/Propellant|Propellant]] 2x
+- [[Propellant|Propellant]] 2x
 
 #### [[Pumpkin bomb|Pumpkin bomb]]
 
@@ -284,7 +284,7 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 
 - [[Items/Regular Items/Jerry Can|Jerry can]]
 - [[Straight pipe|Straight pipe]]
-- [[Components/Firework|Firework]]
+- [[Firework|Firework]]
   Stacks indefinitely to create a bigger blast
 - [[Spraypaint|Spraypaint]] (OPTIONAL)
   Changes color of firework explosion
@@ -323,7 +323,7 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 
 #### [[Knifle|Knifle]]
 
-- [[Components/Knife|Knife]] / [[Machete|machete]]
+- [[Knife|Knife]] / [[Machete|machete]]
 - [[Sniper Rifle|Rifle]]
   Dart shooter, Gun, Lens
 
@@ -399,7 +399,7 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 #### [[Electromagnet ball|Electromagnet ball]]
 
 - [[Components/Ball Of Oblotenium|Ball of oblotenium]]
-- [[Components/Electromagnet|Electromagnet]]
+- [[Electromagnet|Electromagnet]]
   Inherits ball of oblotenium size
 
 #### [[Fuse time|Fuse time]]
@@ -425,7 +425,7 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 
 #### [[Pilot seat|Pilot seat]]
 
-- [[Components/Alien Looker|Looker]]
+- [[Alien Looker|Looker]]
 - [[Components/Seat|Seat]]
 
 #### [[Rotary actuator|Rotary actuator]]

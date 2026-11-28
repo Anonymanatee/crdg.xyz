@@ -44,7 +44,7 @@ class: potion
 
 Teleports the player to a dark, echoey void for a short period. This is located at (-10k, 10k, -10k)
 
-[[Collectibles/Cauldron|Cauldron]]: [[Components/Ball Of Oblotenium|Ball of oblotenium]], [[Components/ORB|ORB]], [[Components/Uranium Rod|Uranium rod]]
+[[Collectibles/Cauldron|Cauldron]]: [[Components/Ball Of Oblotenium|Ball of oblotenium]], [[ORB|ORB]], [[Components/Uranium Rod|Uranium rod]]
 
 [Source notes](https://docs.google.com/document/d/1e596lGtcqha5UJ0B3TbnV4otxj5TkY13zfzx_dPbkro/edit) (last updated 11/9/2026).
 

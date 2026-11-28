@@ -1,0 +1,1 @@
+new component ig??? it has Kg mode, Lb mode, and FlOz mode

@@ -67,12 +67,12 @@ The **Power Push** ability is the first ability of the second mode and it has a 
 ### Direct Strike
 
 *You point to the sky and command a lightning strike to the position you desire.*
-The **Direct Strike** ability is the second ability of the second mode and it has the longest cooldown, clocking in at 85 seconds. It is activated by the F key or B Button, and is the most deadly out of every other ability. Once you activate it, your character will start pointing up and will order a lightning strike to the position of your mouse. This lightning strike acts like a natural one, except that it doesn't count towards obtaining the [[Enlightning Experience]] badge. This means that it electrocutes players an ungodly amount of time, allowing you to finish them quite easily or by stacking the other three abilities on them. This can also be countered using [[Lightning Rod|lightning rods]], as trying to strike an area while a [[lightning rod]] is nearby will automatically redirect it to the rod.
+The **Direct Strike** ability is the second ability of the second mode and it has the longest cooldown, clocking in at 85 seconds. It is activated by the F key or B Button, and is the most deadly out of every other ability. Once you activate it, your character will start pointing up and will order a lightning strike to the position of your mouse. This lightning strike acts like a natural one, except that it doesn't count towards obtaining the [[Enlightning Experience]] badge. This means that it electrocutes players an ungodly amount of time, allowing you to finish them quite easily or by stacking the other three abilities on them. This can also be countered using [[Lightning Rod|lightning rods]], as trying to strike an area while a [[Lightning Rod]] is nearby will automatically redirect it to the rod.
 
 > ![[2025-09-2418-39-58-ezgif.com-video-to-gif-converter.gif|300]]
 >
 >
-> The **Direct Strike** ability on a [[lightning rod]].
+> The **Direct Strike** ability on a [[Lightning Rod]].
 
 ---
 
