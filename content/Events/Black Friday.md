@@ -11,7 +11,7 @@ acquisition: Event
 > > 
 > > ![[Black Friday 2026.png]]
 > > 
-> > 
+> >The stands at spawn advertising the latest black friday's gamepasses. 
 
 In CRDG, Black Friday is a yearly event where limited-time game passes colloquially called "miracles" go on sale for the entire day of that year's Black Friday, then again on Cyber Monday. Every year, miracles from previous years are put on sale (sometimes at a higher or lower price) as well as new miracles released on that year and one miracle sold at a much higher price exclusive to that year, meaning that it doesn't return for the proceeding years. 
 
