@@ -22,7 +22,7 @@ Super glue is an admin-only variant of the Glue item that is able to glue things
 ## Additional information
 
 Super glue is an admin item that is given only to admins of CRDG, which
-behaves as a buffed [[Glue|Glue]]. It is a glue bottle
+behaves as a buffed [[Glue]]. It is a glue bottle
 with a red tint, resembling gorilla glue.
 
 ## Function

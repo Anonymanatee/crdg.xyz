@@ -11,7 +11,7 @@ type: Manifest
 usage:
 dateAdded: November 27th, 2026
 ---
-
+-
 ## Overview
 
 Describe what the component does and where it is found.

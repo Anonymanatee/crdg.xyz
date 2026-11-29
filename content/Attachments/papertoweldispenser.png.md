@@ -1,0 +1,1 @@
+![[Pasted image 20261129145502.png]]![[Pasted image 20261129145503.png]]

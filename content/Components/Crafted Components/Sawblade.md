@@ -45,6 +45,6 @@ class: object
 [[Features/Anvil|Anvil]]
 
 - [[Cog|Cog]]
-- [[Sharpening block|Sharpening block]]
+- [[Sharpening Stone|Sharpening block]]
 
 [Source notes](https://docs.google.com/document/d/1e596lGtcqha5UJ0B3TbnV4otxj5TkY13zfzx_dPbkro/edit) (last updated 11/9/2026).

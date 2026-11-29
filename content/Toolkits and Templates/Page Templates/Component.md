@@ -1,6 +1,6 @@
 ---
 title: New component
-class: component
+class: Component
 acquisition: Component machine
 defaultLocation: Components
 templateDescription: Component overview, properties, usage, and recipes.
@@ -38,4 +38,7 @@ Explain common uses, behavior, and important limitations.
 
 ## Recipes
 
-List contraptions or systems that use this component.
+| Name | Recipe |
+| ---- | ------ |
+|      |        |
+

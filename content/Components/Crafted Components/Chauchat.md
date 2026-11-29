@@ -46,7 +46,7 @@ Dart shooter, Gun, Lens
 
 [[Features/Anvil|Anvil]]
 
-- [[1911|1911]] 2x
+- [[1911 Pistol]] 2x
 - [[Sniper Rifle|Rifle]] 2x
   Dart shooter, Gun, Lens
 

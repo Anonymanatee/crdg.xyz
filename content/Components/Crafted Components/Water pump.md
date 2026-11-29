@@ -43,7 +43,7 @@ class: object
 </div>
 
 [[Features/Anvil|Anvil]]
-
+![[waterpumpimg.png]]
 - [[Drill|Drill]]
 - [[Fluid pump|Fluid pump]]
 

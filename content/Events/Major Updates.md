@@ -44,7 +44,7 @@ tags:
 
 ###### Added: {#added_2}
 
-- [[Glue|Glue]]
+- [[rubberized glue (formerly glue)|Glue]]
 - Faster debris cleaning (-20 Seconds)
 
 ## 2023 {#section_1}

@@ -43,8 +43,8 @@ class: object
 </div>
 
 [[Features/Anvil|Anvil]]
-
-- [[Air compressor|Air compressor]]
+![[cryopumpimg.png]]
+- [[Air Compressor|Air compressor]]
 - [[Gas condenser|Gas condenser]]
 - [[Skate|Skate]] 2x
 

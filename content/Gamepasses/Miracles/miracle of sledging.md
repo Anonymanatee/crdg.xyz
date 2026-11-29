@@ -21,7 +21,7 @@ The Miracle of Sledging is a Limited Black Friday Miracle costing 1899 Robux and
 > [!infobox|n-th]
 > ## New component
 >
-> ![[miracleofsledgingimg.png|center]]
+> ![[miracleofsledgingimg.png]]
 >
 > ### Component Info
 >

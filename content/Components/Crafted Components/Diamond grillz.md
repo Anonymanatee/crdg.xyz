@@ -45,6 +45,6 @@ class: object
 [[Features/Anvil|Anvil]]
 
 - [[Diamond|Diamond]]
-- [[Chattering teeth|Chattering teeth]]
+- [[Chattering Teeth (Gyroscope)|Chattering teeth]]
 
 [Source notes](https://docs.google.com/document/d/1e596lGtcqha5UJ0B3TbnV4otxj5TkY13zfzx_dPbkro/edit) (last updated 11/9/2026).

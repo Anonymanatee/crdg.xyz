@@ -46,7 +46,7 @@ Inherits magnet size
 
 [[Features/Anvil|Anvil]]
 
-- [[Copper rod|Copper rod]]
+- [[Copper Rod|Copper rod]]
 - [[Magnet|Magnet]]
   Inherits magnet size
 

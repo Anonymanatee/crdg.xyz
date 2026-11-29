@@ -46,7 +46,7 @@ Components are the primary in game objects that can be used for building with [[
 
 [[Planter]]
 
-[[Rubber]]
+[[Rubber slab]]
 
 [[content/Components/Seat]]
 

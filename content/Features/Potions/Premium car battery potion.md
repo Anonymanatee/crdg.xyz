@@ -44,6 +44,6 @@ class: potion
 
 Makes the player activate battery holsters when touching them
 
-[[Collectibles/Cauldron|Cauldron]]: [[Premium car battery|Premium car battery]]
+[[Collectibles/Cauldron|Cauldron]]: [[Premium battery|Premium car battery]]
 
 [Source notes](https://docs.google.com/document/d/1e596lGtcqha5UJ0B3TbnV4otxj5TkY13zfzx_dPbkro/edit) (last updated 11/9/2026).

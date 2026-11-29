@@ -37,4 +37,6 @@ Copy its infobox values into the matching frontmatter properties, and set image 
 Explain common uses, behavior, and important limitations.
 ## Recipes
 
-List contraptions or systems that use this manifest.
+| Name | Recipe |
+| ---- | ------ |
+|      |        |

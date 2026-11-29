@@ -53,7 +53,7 @@ tags:
 > 
 > ### Gamepass info
 > 
-> | Cost | Off Sale (Previous 400) |
+> | Cost | 200 |
 > | --- | --- |
 > | Gives | summon emote |
 

@@ -90,29 +90,29 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 ### Size increase by crafting with two of the same thing
 
 - [[Components/Ball Of Oblotenium|Ball of oblotenium]]
-- [[Copper rod|Copper rod]]
+- [[Copper Rod|Copper rod]]
 - [[Electromagnet ball|Electromagnet ball]]
 - [[Components/Linear Actuator|Linear actuator]]
-- [[Linear motor|Linear motor]]
+- [[Linear Motor|Linear motor]]
 - [[Magnet|Magnet]]
 - [[Magnet ball|Magnet ball]]
 - [[Scale|Scale]]
 - [[Components/Spring|Spring]]
-- [[Steel beam|Steel beam]]
-- [[Straight pipe|Straight pipe]]
+- [[Steel Beam|Steel beam]]
+- [[Straight Pipe|Straight pipe]]
 
 ### Size decrease by crafting with something and a gun
 
-- [[Copper rod|Copper rod]]
+- [[Copper Rod|Copper rod]]
 - [[Electromagnet ball|Electromagnet ball]]
 - [[Components/Linear Actuator|Linear actuator]]
-- [[Linear motor|Linear motor]]
+- [[Linear Motor|Linear motor]]
 - [[Magnet|Magnet]]
 - [[Magnet ball|Magnet ball]]
 - [[Scale|Scale]]
 - [[Components/Spring|Spring]]
-- [[Steel beam|Steel beam]]
-- [[Straight pipe|Straight pipe]]
+- [[Steel Beam|Steel beam]]
+- [[Straight Pipe|Straight pipe]]
 
 ### Can be changed by crafting on its own
 
@@ -126,20 +126,20 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
   Changes lettered input
 - [[Magnet ball|Magnet ball]]
   Cycles between North, South or both poles
-- [[Steel beam|Steel beam]]
+- [[Steel Beam|Steel beam]]
   Changes size
-- [[Tire|Tire]]
+- [[Wheel]]
   Cycles between 4 different sizes (Tire, Large wheel, Little wheel, Medium wheel)
 
 ### Can be combined with anything
 
 - [[Items/Regular Items/Cardboard|Cardboard]]
   Changes material state
-- [[Palette card|Palette card]]
+- [[Palette Card|Palette card]]
   Changes object color to match the palette card hex value
 - [[PVC|PVC]]
   Changes material state
-- [[Scoped tripwire|Scoped tripwire]] / [[Components/Tripwire|Tripwire]]
+- [[Scoped Tripwire|Scoped tripwire]] / [[Components/Tripwire|Tripwire]]
   Makes tripwire detection selective to a certain part
 
 ### Alien tech
@@ -203,19 +203,19 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 
 #### [[Chauchat|Chauchat]]
 
-- [[1911|1911]] 2x
-- [[Sniper Rifle|Rifle]] 2x
-  Dart shooter, Gun, Lens
+- [[1911 Pistol]] 2x
+- [[Sniper Rifle|Rifle]] 2x (Dart shooter, gun, lens)
+
 
 #### [[Conduit Pipe|Conduit Pipe]]
 
-- [[Funnel pipe|Funnel pipe]]
+- [[Funnel pipe]]
 - [[Leafblower|Leafblower]] 2x
 - [[Tractor Beam|Tractor beam]]
 
 #### [[DP-28|DP-28]]
 
-- [[1911|1911]] 2x
+- [[1911 Pistol]] 2x
 - [[Chauchat|Chauchat]] 2x
   1911 2x, Rifle 2x
 - [[Sniper Rifle|Rifle]] 2x
@@ -223,7 +223,7 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 
 #### [[MG-42|MG-42]]
 
-- [[1911|1911]] 2x
+- [[1911 Pistol]] 2x
 - [[Chauchat|Chauchat]] 2x
   1911 2x, Rifle 2x
 - [[DP-28|DP-28]] 2x
@@ -248,13 +248,13 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 #### [[Attraction Bomb|Attractor bomb]]
 
 - [[Items/Regular Items/Jerry Can|Jerry can]]
-- [[Fluid pump|Fluid pump]]
+- [[Fluid Pump|Fluid pump]]
 - [[Components/Uranium Rod|Uranium rod]]
 
 #### [[Banana can|Banana can]]
 
 - [[Items/Regular Items/Jerry Can|Jerry can]]
-- [[Components/Banana|Banana]] 3x
+- [[Banana|Banana]] 3x
 
 #### [[Nuclear Bomb|Oblotenium nuke]]
 
@@ -283,7 +283,7 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 #### [[Firework Artillery Shell|Firework tank round]]
 
 - [[Items/Regular Items/Jerry Can|Jerry can]]
-- [[Straight pipe|Straight pipe]]
+- [[Straight Pipe|Straight pipe]]
 - [[Firework|Firework]]
   Stacks indefinitely to create a bigger blast
 - [[Spraypaint|Spraypaint]] (OPTIONAL)
@@ -292,25 +292,25 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 #### [[Gas Artillery Shell|Gas tank round]]
 
 - [[Items/Regular Items/Jerry Can|Jerry can]]
-- [[Straight pipe|Straight pipe]]
-- [[Water balloon|Water balloon]]
+- [[Straight Pipe|Straight pipe]]
+- [[Water Balloon]]
   Inherits whatever is currently inside the water balloon
 
 #### [[HE Artillery Shell|Tank round]]
 
 - [[Items/Regular Items/Jerry Can|Jerry can]]
-- [[Straight pipe|Straight pipe]]
+- [[Straight Pipe|Straight pipe]]
 
 #### [[AP Artillery Shell|Armor-piercing tank round]]
 
 - [[Items/Regular Items/Jerry Can|Jerry can]]
-- [[Straight pipe|Straight pipe]]
+- [[Straight Pipe|Straight pipe]]
 - [[Components/Gun|Gun]]
 
 #### [[Tracer Artillery Shell|Tracer tank round]]
 
 - [[Items/Regular Items/Jerry Can|Jerry can]]
-- [[Straight pipe|Straight pipe]]
+- [[Straight Pipe|Straight pipe]]
 - [[Components/Flashbang|Flashbang]]
 
 
@@ -323,19 +323,19 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 
 #### [[Knifle|Knifle]]
 
-- [[Knife|Knife]] / [[Machete|machete]]
+- [[Knife|Knife]] / [[Machete|Machete]]
 - [[Sniper Rifle|Rifle]]
   Dart shooter, Gun, Lens
 
 #### [[Sawblade|Sawblade]]
 
 - [[Cog|Cog]]
-- [[Sharpening block|Sharpening block]]
+- [[Sharpening Stone|Sharpening block]]
 
 #### [[Breech-Loading Cannon|Tank cannon]]
 
 - [[Components/Cannon|Cannon]]
-- [[Straight pipe|Straight pipe]]
+- [[Straight Pipe|Straight pipe]]
 
 
 ### General fishing rods
@@ -350,7 +350,7 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 #### [[Golden fishing rod|Golden fishing rod]]
 
 - [[Fish/Regular Fishing Rod|Fishing rod]]
-- [[Gold bar|Gold bar]]
+- [[Gold Bar|Gold bar]]
 
 #### [[Jumbo fishing rod|Jumbo fishing rod]]
 
@@ -362,7 +362,7 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 #### [[Bearing pipe|Bearing pipe]]
 
 - [[Ball bearing|Ball bearing]]
-- [[Straight pipe|Straight pipe]]
+- [[Straight Pipe|Straight pipe]]
 
 #### [[Cardboard box|Cardboard box]]
 
@@ -370,25 +370,25 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 
 #### [[Crane magnet|Crane magnet]]
 
-- [[Car battery|Car battery]]
+- [[Rusty Battery]]
 - [[Components/Cable|Cable]] 4x
 - [[Magnet|Magnet]] 2x
 
 #### [[Cryopump|Cryopump]]
 
-- [[Air compressor|Air compressor]]
+- [[Air Compressor|Air compressor]]
 - [[Gas condenser|Gas condenser]]
 - [[Skate|Skate]] 2x
 
 #### [[Diamond drill|Diamond drill]]
 
-- [[Diamond|Diamond]]
+- [[Diamond]]
 - [[Drill|Drill]]
 
 #### [[Diamond grillz|Diamond grillz]]
 
 - [[Diamond|Diamond]]
-- [[Chattering teeth|Chattering teeth]]
+- [[Chattering Teeth (Gyroscope)]]
 
 #### [[Electromagnet|Electromagnet]]
 
@@ -400,13 +400,13 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 
 - [[Components/Ball Of Oblotenium|Ball of oblotenium]]
 - [[Electromagnet|Electromagnet]]
-  Inherits ball of oblotenium size
+  (Inherits ball of oblotenium size)
 
 #### [[Fuse time|Fuse time]]
 
 - [[Fuse|Fuse]]
 - [[Components/Stopwatch|Stopwatch]]
-  Influenced by time on stopwatch
+  (Influenced by time on stopwatch)
 
 #### [[Interacter|Interacter]]
 
@@ -417,11 +417,11 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 
 - [[Components/Ball Of Oblotenium|Ball of oblotenium]]
 - [[Magnet|Magnet]]
-  Inherits ball of oblotenium size
+  (Inherits ball of oblotenium size)
 
 #### [[Paper plane|Paper plane]]
 
-- [[Towel|Towel]] 2x
+- [[Paper Towel]] 2x
 
 #### [[Pilot seat|Pilot seat]]
 
@@ -441,11 +441,11 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 #### [[Sandbag|Sandbag]]
 
 - [[Pillow|Pillow]]
-- [[Sand|Sand]]
+- [[Bag of sand|Sand]]
 
 #### [[Spraycan color change|Spraycan color change]]
 
-- [[Palette card|Palette card]]
+- [[Palette Card|Palette card]]
 - [[Items/Regular Items/Spray paint|Spraycan]]
 
 #### [[Universal joint|Universal joint]]
@@ -461,4 +461,4 @@ When struck, the Anvil produces a metallic hammering sound and briefly releases 
 #### [[Water pump|Water pump]]
 
 - [[Drill|Drill]]
-- [[Fluid pump|Fluid pump]]
+- [[Fluid Pump|Fluid pump]]

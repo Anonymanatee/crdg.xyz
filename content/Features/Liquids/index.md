@@ -13,7 +13,7 @@ class: page
 - [[Features/Liquids/Fish goo|Fish goo]]
 - [[Features/Liquids/Gasoline (liquid)|Gasoline (liquid)]]
 - [[Features/Liquids/Gold (liquid)|Gold (liquid)]]
-- [[Features/Liquids/Goldonade|Goldonade]]
+- [[Goldonade (Gold Lemonade)|Goldonade (Gold Lemonade)]]
 - [[Features/Liquids/Honey|Honey]]
 - [[Features/Liquids/Hot cocoa|Hot cocoa]]
 - [[Features/Liquids/Juices of the monkfish|Juices of the monkfish]]

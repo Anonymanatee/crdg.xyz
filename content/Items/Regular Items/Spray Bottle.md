@@ -54,7 +54,7 @@ class: item
 | --- | --- |
 | [[Features/Liquids/Diesel\|Diesel (liquid)]] | Spraying on fuel tanks refuels |
 | [[Features/Liquids/Gold (liquid)\|Gold]] | Turns planter soil golden |
-| [[Features/Liquids/Goldonade\|Goldonade]] | Turns metal into gold |
+| [[Goldonade (Gold Lemonade)\|Goldonade]] | Turns metal into gold |
 | [[Features/Liquids/Honey\|Honey]] | Gives objects more friction |
 | [[Features/Liquids/Lemonade\|Lemonade]] | Removes rust |
 | [[Features/Liquids/Liquid nitrogen\|Liquid nitrogen]] | Makes things slippery |

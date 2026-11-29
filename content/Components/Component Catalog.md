@@ -2,7 +2,7 @@
 title: Component Catalog
 ---
 
-Components are the primary in game objects that can be used for building with [[Glue]]. There are a few sources of components, namely [[more component points]], [[Manifests]], [[Alien Summoning]], and [[Map/index|Map]] items.
+Components are the primary in game objects that can be used for building with [[Glue]]. There are a few sources of components, namely [[Component Machine]], [[Manifests]], [[Alien Summoning]], and [[Map/index|Map]] items.
 
 ---
 
@@ -50,7 +50,7 @@ Components are the primary in game objects that can be used for building with [[
 
 [[Planter]]
 
-[[Rubber]]
+[[Rubber slab]]
 
 [[content/Components/Seat]]
 

@@ -44,6 +44,6 @@ class: potion
 
 Turns the player into a pickle, removing their controls but allowing them to be grabbed
 
-[[Collectibles/Cauldron|Cauldron]]: [[Pickle|Pickle]], [[Pickle juice|Pickle juice]], [[Components/Uranium Rod|Uranium rod]]
+[[Collectibles/Cauldron|Cauldron]]: [[Pickle Jar|Pickle]], [[Pickle juice|Pickle juice]], [[Components/Uranium Rod|Uranium rod]]
 
 [Source notes](https://docs.google.com/document/d/1e596lGtcqha5UJ0B3TbnV4otxj5TkY13zfzx_dPbkro/edit) (last updated 11/9/2026).

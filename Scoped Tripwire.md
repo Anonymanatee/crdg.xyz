@@ -1,3 +1,16 @@
+---
+title: Scoped Tripwire
+class: component
+acquisition: Anvil
+defaultLocation: Components
+templateDescription: Component overview, properties, usage, and recipes.
+tags:
+  - components/Crafted
+image:
+type:
+usage:
+dateAdded:
+---
 <div style="display:flex;align-items:center;gap:10px;
     margin:10px 5px 5px 5px;
     padding:0; 
@@ -37,3 +50,31 @@
         </div>
     </div>
 </div>
+
+## Overview
+
+Describe what the component does and where it is found.
+
+Copy its infobox values into the matching frontmatter properties, and set image to an image wikilink. Keep type separate from acquisition, which describes how the component is obtained. Leave unknown values blank.
+
+## Properties
+
+> [!infobox|n-th]
+> ## Scoped Tripwire
+>
+> ![[Component image.png]]
+>
+> ### Component Info
+>
+> | Type | Component |
+> | --- | --- |
+> | **Usage** | |
+> | **Date Added** | |
+
+## Usage
+
+Explain common uses, behavior, and important limitations.
+
+## Recipes
+
+List contraptions or systems that use this component.

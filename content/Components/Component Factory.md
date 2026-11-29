@@ -1,1 +1,1 @@
-requires [[more component points|more component points]]
+requires [[more component points (formerly component machine)|more component points]]
