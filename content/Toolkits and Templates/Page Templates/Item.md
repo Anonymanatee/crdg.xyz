@@ -2,7 +2,7 @@
 title: New item
 class: item
 image:
-type:
+type: Item
 acquisition: Regular
 requirements:
 obtainment:
@@ -19,7 +19,7 @@ templateDescription: Item overview, obtainment, requirements, and usage.
 >
 > ### Item Info
 >
-> | Type | |
+> | Type | Item |
 > | --- | --- |
 > | **Requirements** | |
 > | **Obtainment** | |

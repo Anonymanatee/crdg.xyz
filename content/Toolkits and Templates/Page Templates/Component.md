@@ -27,7 +27,7 @@ Copy its infobox values into the matching frontmatter properties, and set image 
 >
 > ### Component Info
 >
-> | Type | |
+> | Type | Component |
 > | --- | --- |
 > | **Usage** | |
 > | **Date Added** | |
