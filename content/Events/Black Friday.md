@@ -7,7 +7,7 @@ acquisition: Event
 > 
 > ## Black Friday
 > 
-> > [!caption|center wfull txt-s]
+> > [!2026 Black Friday|center wfull txt-s]
 > > 
 > > ![[Black Friday 2026.png]]
 > > 
